@@ -1,0 +1,20 @@
+* { box-sizing: border-box }
+body { margin: 0; border-top: 4px solid #ed5155; color: #262b3b; font: 16px/1.55 system-ui, sans-serif }
+main { width: min(700px, 90%); margin: clamp(36px, 9vh, 100px) auto }
+header, section div { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+svg, a, summary { color: #b33139 }
+h1 { margin: 0; font-size: clamp(23px, 5vw, 40px); letter-spacing: -.045em }
+span { background: #ffebea; color: #a12c35; padding: 3px 10px; border-radius: 18px; font-size: 13px; font-weight: 650 }
+p { color: #50596b; margin: 6px 0 24px; overflow-wrap: anywhere }
+label { display: block; margin: 24px 0 7px; font-weight: 600 }
+small, footer { font-weight: 400; color: #60697b; font-size: 14px }
+input, select, button { font: inherit; padding: 11px 14px; border-radius: 8px; border: 1px solid #d6dae3; width: 100%; background: white; color: inherit }
+section { background: #f2f4f8; padding: 16px 18px; margin-top: 10px; border-radius: 9px; font-size: 14px }
+section div { justify-content: space-between }
+summary { margin-top: 10px; cursor: pointer }
+pre { white-space: pre-wrap; font: inherit; overflow-wrap: anywhere }
+button { width: auto; margin: 22px 0 12px; background: #c73440; color: white; border: none; font-weight: 600; cursor: pointer; padding-inline: 21px }
+button:hover { background: #a62431 }
+article { margin-top: 30px; border-top: 1px solid #d6dae3; outline: none }
+h2 { margin-bottom: 0 }
+h3 { font-size: 17px; margin-bottom: 0 }

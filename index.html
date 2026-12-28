@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Resume Critiquer | Demo</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="36" height="40" viewBox="0 0 36 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 3H5v34h26V13L21 3v10h10M11 14h5M11 21h14M11 28h10"/>
+      </svg>
+      <h1>AI Resume Critiquer</h1><span>Demo</span>
+    </header>
+    <p>Choose a sample resume and see how the feedback changes with your target role.</p>
+    <form>
+      <label for="sample">Sample resume</label>
+      <select id="sample"></select>
+      <section>
+        <div><strong id="filename"></strong><a download id="download">Download TXT</a></div>
+        <details><summary>Preview resume</summary><pre></pre></details>
+      </section>
+      <label for="role">Target job role <small>(optional)</small></label>
+      <input id="role" list="roles" placeholder="e.g. Frontend Developer" maxlength="100">
+      <datalist id="roles"></datalist>
+      <button>Analyze Resume</button>
+      <footer>Demo uses fictional resumes and preset feedback. File uploads and live AI are disabled.</footer>
+    </form>
+    <article hidden tabindex="-1">
+      <h2>Analysis Results</h2>
+      <p id="context"></p>
+      <div id="feedback"></div>
+    </article>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
